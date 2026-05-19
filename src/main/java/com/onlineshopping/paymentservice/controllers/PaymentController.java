@@ -19,8 +19,8 @@ public class PaymentController {
     }
 
 @PostMapping("/initiate/{orderId}")
-    public String initatePayment(@PathVariable("orderId") Long orderId)
+    public String initatePayment(@PathVariable("orderId") Long orderId) throws Exception
     {
-      return null;
+      return paymentservice.initatePayment(orderId);
     }
 }

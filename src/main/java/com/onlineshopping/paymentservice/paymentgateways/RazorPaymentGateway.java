@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component;
 public class RazorPaymentGateway implements PaymentGateway{
 
     @Override
-    public String initiatePayment(Long orderId, String phoneNumber, double amount) {
+    public String initiatePayment(Long orderId) {
         return null;
     }
 }
